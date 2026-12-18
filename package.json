@@ -1,0 +1,11 @@
+{
+  "name": "rakesh-bm-portfolio",
+  "version": "1.0.0",
+  "description": "Landing page and portfolio website of Rakesh BM. Static HTML, CSS and JavaScript, no build step.",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve . -l 3000",
+    "dev": "python3 -m http.server 3000"
+  },
+  "license": "MIT"
+}
